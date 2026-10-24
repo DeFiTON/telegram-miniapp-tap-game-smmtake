@@ -50,11 +50,3 @@ It is built for **casual players** who enjoy tap-to-earn games, and for the **Te
 ## Links
 
 - Play: https://smmtake.ru
-
-## Related projects
-
-Related tools:
-
-- [Telegram Mini App Game — stenbit](https://github.com/DeFiTON/telegram-miniapp-tap-game-stenbit)
-- [Telegram Mini App Game — likfool](https://github.com/DeFiTON/telegram-miniapp-tap-game-likfool)
-- [Telegram Mini App Game — terminus](https://github.com/DeFiTON/telegram-miniapp-tap-game-terminus)
